@@ -14,25 +14,25 @@ x install neovim
 
 ## 代码洞察
 
-合计: **1,081,112** 行代码（覆盖前 5 种语言、共 **3499** 个文件）。
+合计: **1,081,324** 行代码（覆盖前 5 种语言、共 **3499** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| VimScript | 415,777 | 22,045 | 20,953 | 2062 |
-| Lua | 361,027 | 64,621 | 34,178 | 863 |
-| C | 277,200 | 51,855 | 32,681 | 227 |
+| VimScript | 415,895 | 22,000 | 20,937 | 2062 |
+| Lua | 361,101 | 64,630 | 34,183 | 863 |
+| C | 277,218 | 51,854 | 32,681 | 227 |
 | CHeader | 16,838 | 3,504 | 3,097 | 304 |
 | CMake | 2,944 | 337 | 487 | 43 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.7 / 10**
+总评分: **4.6 / 10**
 
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 9/23 approved changesets -- score normalized to 3
 - **Dangerous-Workflow** (-1/10) — no workflows found
-- **Token-Permissions** (-1/10) — No tokens found
 
 ## 源代码
 
@@ -42,64 +42,45 @@ x install neovim
 
 ## 发布
 
-- **最新版本**: `nightly` (2026-10-09)
-- **最近提交**: 2026-11-30
+- **最新版本**: `v0.12.7` (2026-12-01)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 104,029 · **Fork**: 7,340 · **开放 issue**: 14,890 · **贡献者**: 1,972
+- **Star**: 104,106 · **Fork**: 7,347 · **开放 issue**: 14,894 · **贡献者**: 1,973
 
 ## 累计统计
 
-- **发布数**: 56 · **已合并 PR**: 20539 · **开放 PR**: 309 · **已关闭 issue**: 13228 · **开放 issue**: 1662 · **提交数**: 38917
+- **发布数**: 57 · **已合并 PR**: 20548 · **开放 PR**: 312 · **已关闭 issue**: 13230 · **开放 issue**: 1664 · **提交数**: 38924
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 222 | 34 | 42 | 58 | 285 |
-| last60d | 2026-10-01 | 3 | 420 | 51 | 114 | 97 | 608 |
-| 90d | 2026-09-01 | 3 | 741 | 80 | 203 | 146 | 1077 |
-| last180d | 2026-06-03 | 6 | 1628 | 123 | 435 | 244 | 2622 |
-| 360d | 2025-12-05 | 11 | 3526 | 180 | 1026 | 399 | 5383 |
-| last720d | 2024-12-10 | 19 | 6349 | 226 | 2236 | 656 | 7606 |
+| 30d | 2026-11-01 | 3 | 221 | 35 | 41 | 60 | 293 |
+| last60d | 2026-10-02 | 4 | 426 | 53 | 111 | 100 | 616 |
+| 90d | 2026-09-02 | 4 | 728 | 83 | 197 | 145 | 1085 |
+| last180d | 2026-06-04 | 7 | 1627 | 125 | 435 | 246 | 2630 |
+| 360d | 2025-12-06 | 12 | 3530 | 183 | 1026 | 402 | 5391 |
+| last720d | 2024-12-11 | 20 | 6352 | 229 | 2233 | 659 | 7599 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [nvim-linux-arm64.appimage](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.appimage) | 10.8 MiB | `native/linux/arm64` |
-| [nvim-linux-arm64.appimage.zsync](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.appimage.zsync) | 38.1 KiB | `native/linux/arm64` |
-| [nvim-linux-arm64.tar.gz](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
-| [nvim-linux-x86_64.appimage](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.appimage) | 10.9 MiB | `native/linux/x64` |
-| [nvim-linux-x86_64.appimage.zsync](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.appimage.zsync) | 38.5 KiB | `native/linux/x64` |
-| [nvim-linux-x86_64.tar.gz](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz) | 10.9 MiB | `native/linux/x64` |
-| [nvim-macos-arm64.tar.gz](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-arm64.tar.gz) | 9.2 MiB | `native/darwin/arm64` |
-| [nvim-macos-x86_64.tar.gz](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-x86_64.tar.gz) | 9.4 MiB | `native/darwin/x64` |
-| [nvim-win-arm64.msi](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win-arm64.msi) | 12.4 MiB | `other` |
-| [nvim-win-arm64.zip](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win-arm64.zip) | 12.6 MiB | `other` |
-| [nvim-win64.msi](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.msi) | 11.9 MiB | `native/win/x64` |
-| [nvim-win64.zip](https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.zip) | 12.0 MiB | `native/win/x64` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/neovim) 上共有 **189** 个发行版报告此项目。**55** 个 ✅ 已是最新上游版本，**93** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.12.6` | ✅ latest |
-| Debian 14 | `0.12.4` | ⚠️ outdated |
-| Debian 13 | `0.10.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.11.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.5` | ⚠️ outdated |
-| Arch | `0.12.6` | ✅ latest |
-| Homebrew | `0.12.6` | ✅ latest |
-| Fedora rawhide | `0.12.6` | ✅ latest |
-| Nix unstable | `0.12.6` | ✅ latest |
-| Void | `0.12.6` | ✅ latest |
-| Alpine edge | `0.12.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.12.6` | ✅ latest |
+| [nvim-linux-arm64.appimage](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.appimage) | 10.8 MiB | `native/linux/arm64` |
+| [nvim-linux-arm64.appimage.zsync](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.appimage.zsync) | 38.1 KiB | `native/linux/arm64` |
+| [nvim-linux-arm64.tar.gz](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
+| [nvim-linux-x86_64.appimage](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.appimage) | 10.9 MiB | `native/linux/x64` |
+| [nvim-linux-x86_64.appimage.zsync](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.appimage.zsync) | 38.4 KiB | `native/linux/x64` |
+| [nvim-linux-x86_64.tar.gz](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.tar.gz) | 10.9 MiB | `native/linux/x64` |
+| [nvim-macos-arm64.tar.gz](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-arm64.tar.gz) | 9.2 MiB | `native/darwin/arm64` |
+| [nvim-macos-x86_64.tar.gz](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-x86_64.tar.gz) | 9.4 MiB | `native/darwin/x64` |
+| [nvim-win-arm64.msi](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win-arm64.msi) | 12.4 MiB | `other` |
+| [nvim-win-arm64.zip](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win-arm64.zip) | 12.6 MiB | `other` |
+| [nvim-win64.msi](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.msi) | 11.9 MiB | `native/win/x64` |
+| [nvim-win64.zip](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.zip) | 12.0 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -110,4 +91,4 @@ neovim 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:04:15Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T15:56:15Z._
