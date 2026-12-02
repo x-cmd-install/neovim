@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 11360776,
       "digest": "sha256:279b6902e6b83c36a725f63a7462f2809a16083a4e05a3270428023eac33bbc2",
-      "download_count": 53,
+      "download_count": 695,
       "created_at": "2026-12-01T13:29:28Z",
       "updated_at": "2026-12-01T13:29:28Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.appimage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 39057,
       "digest": "sha256:91865f6c6a5110b1bfab7b29faa77815936f900d6b8bb4ee28a9705b0d4d0c69",
-      "download_count": 3,
+      "download_count": 22,
       "created_at": "2026-12-01T13:29:28Z",
       "updated_at": "2026-12-01T13:29:28Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.appimage.zsync"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 11366622,
       "digest": "sha256:30a7b798b35426f6d3197c6b780f6f3860125c14f8cc12d10df1d43e60aee4eb",
-      "download_count": 48,
+      "download_count": 729,
       "created_at": "2026-12-01T13:29:26Z",
       "updated_at": "2026-12-01T13:29:27Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11450872,
       "digest": "sha256:597eb0fe95d4d82a7f6042c4acb587453cd9368535f913a18a8b1f0a81c7b7f1",
-      "download_count": 71,
+      "download_count": 744,
       "created_at": "2026-12-01T13:29:26Z",
       "updated_at": "2026-12-01T13:29:27Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.appimage"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 39367,
       "digest": "sha256:581fc9a4558e6ee075749f091096f9de55e290842dd331b71cd0bfac8a3cd5a6",
-      "download_count": 10,
+      "download_count": 120,
       "created_at": "2026-12-01T13:29:27Z",
       "updated_at": "2026-12-01T13:29:28Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.appimage.zsync"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 11409691,
       "digest": "sha256:bb488a65a18b75c4bf35f128ac91b962eab845ba0e89685f33609b70f6090a12",
-      "download_count": 557,
+      "download_count": 7510,
       "created_at": "2026-12-01T13:29:26Z",
       "updated_at": "2026-12-01T13:29:27Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 9596369,
       "digest": "sha256:465d836c7a5bf950f026c4f2debc4764f5699a26e56f431da098bcbbfeab2c70",
-      "download_count": 56,
+      "download_count": 825,
       "created_at": "2026-12-01T13:29:26Z",
       "updated_at": "2026-12-01T13:29:27Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9845134,
       "digest": "sha256:1a50e1483158dd5a12e7ebdbdef194848950e25589e948ddfa00ec02fd49c7b5",
-      "download_count": 21,
+      "download_count": 246,
       "created_at": "2026-12-01T13:29:26Z",
       "updated_at": "2026-12-01T13:29:27Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-x86_64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 13021244,
       "digest": "sha256:791903e890e8c7f7787ecdcf2f67461032d3fa249bfed0108636320223786811",
-      "download_count": 16,
+      "download_count": 304,
       "created_at": "2026-12-01T13:29:28Z",
       "updated_at": "2026-12-01T13:29:29Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win-arm64.msi"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 13191206,
       "digest": "sha256:c39f908464ef7b6d9ab2afa8e65b649c336d28b68e9fbe2ffd37a522220fd629",
-      "download_count": 12,
+      "download_count": 97,
       "created_at": "2026-12-01T13:29:28Z",
       "updated_at": "2026-12-01T13:29:29Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win-arm64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 12460092,
       "digest": "sha256:b5fed1b8c478602eb83fab2c6cdfaf796a0d9d0d8dfee83abec5cc92961b1ad9",
-      "download_count": 80,
+      "download_count": 5665,
       "created_at": "2026-12-01T13:29:28Z",
       "updated_at": "2026-12-01T13:29:29Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.msi"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 12625111,
       "digest": "sha256:c487a2c4fbbe633b62e2c981dbd775c1fd01e11312043d15ca613532565e54ab",
-      "download_count": 39,
+      "download_count": 3385,
       "created_at": "2026-12-01T13:29:28Z",
       "updated_at": "2026-12-01T13:29:29Z",
       "browser_download_url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.zip"
@@ -474,14 +474,14 @@
   "body": "```\nNVIM v0.12.7\nBuild type: Release\nLuaJIT 2.1.1774638290\n```\n\n## Release notes\n\n- [Changelog](https://github.com/neovim/neovim/commit/96097f57c767ade032da024a1be55686e8c4badd) (fixes + features)\n- [News](./runtime/doc/news.txt) (`:help news` in Nvim)\n\n## Install\n\n### Windows\n\n#### Zip\n\n1. Download **nvim-win64.zip** (or **nvim-win-arm64.zip** for ARM)\n2. Extract the zip\n3. Run `nvim.exe` in your terminal\n\n#### MSI\n\n1. Download **nvim-win64.msi** (or **nvim-win-arm64.msi** for ARM)\n2. Run the MSI\n3. Run `nvim.exe` in your terminal\n\nNote: On Windows \"Server\" you may need to [install `vcruntime*.dll`](https://neovim.io/doc/install/#windows).\n\n### macOS (x86_64)\n\n1. Download **nvim-macos-x86_64.tar.gz**\n2. Run `xattr -c ./nvim-macos-x86_64.tar.gz` (to avoid \"unknown developer\" warning)\n3. Extract: `tar xzvf nvim-macos-x86_64.tar.gz`\n4. Run `./nvim-macos-x86_64/bin/nvim`\n\n### macOS (arm64)\n\n1. Download **nvim-macos-arm64.tar.gz**\n2. Run `xattr -c ./nvim-macos-arm64.tar.gz` (to avoid \"unknown developer\" warning)\n3. Extract: `tar xzvf nvim-macos-arm64.tar.gz`\n4. Run `./nvim-macos-arm64/bin/nvim`\n\n### Linux (x86_64)\n\nIf your system does not have the required glibc version, try the (unsupported) [builds for older glibc](https://github.com/neovim/neovim-releases).\n\n#### AppImage\n\n1. Download **nvim-linux-x86_64.appimage**\n2. Run `chmod u+x nvim-linux-x86_64.appimage && ./nvim-linux-x86_64.appimage`\n   - If your system does not have FUSE you can [extract the appimage](https://github.com/AppImage/AppImageKit/wiki/FUSE#type-2-appimage):\n     ```bash\n     ./nvim-linux-x86_64.appimage --appimage-extract\n     ./squashfs-root/usr/bin/nvim\n     ```\n\n#### Tarball\n\n1. Download **nvim-linux-x86_64.tar.gz**\n2. Extract: `tar xzvf nvim-linux-x86_64.tar.gz`\n3. Run `./nvim-linux-x86_64/bin/nvim`\n\n### Linux (arm64)\n\n#### AppImage\n\n1. Download **nvim-linux-arm64.appimage**\n2. Run `chmod u+x nvim-linux-arm64.appimage && ./nvim-linux-arm64.appimage`\n   - If your system does not have FUSE you can [extract the appimage](https://github.com/AppImage/AppImageKit/wiki/FUSE#type-2-appimage):\n     ```bash\n     ./nvim-linux-arm64.appimage --appimage-extract\n     ./squashfs-root/usr/bin/nvim\n     ```\n\n#### Tarball\n\n1. Download **nvim-linux-arm64.tar.gz**\n2. Extract: `tar xzvf nvim-linux-arm64.tar.gz`\n3. Run `./nvim-linux-arm64/bin/nvim`\n\n### Other\n\n- Install by [package manager](https://github.com/neovim/neovim/blob/master/INSTALL.md#install-from-package)\n",
   "reactions": {
     "url": "https://api.github.com/repos/neovim/neovim/releases/464815329/reactions",
-    "total_count": 17,
-    "+1": 6,
+    "total_count": 48,
+    "+1": 14,
     "-1": 0,
-    "laugh": 0,
-    "hooray": 1,
+    "laugh": 1,
+    "hooray": 12,
     "confused": 0,
-    "heart": 3,
-    "rocket": 6,
-    "eyes": 1
+    "heart": 6,
+    "rocket": 11,
+    "eyes": 4
   }
 }
