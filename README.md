@@ -14,13 +14,13 @@ x install neovim
 
 ## Code insight
 
-Total: **1,081,324** lines of code across **3499** files in the top 5 languages.
+Total: **1,081,350** lines of code across **3499** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| VimScript | 415,895 | 22,000 | 20,937 | 2062 |
+| VimScript | 415,913 | 22,002 | 20,937 | 2062 |
 | Lua | 361,101 | 64,630 | 34,183 | 863 |
-| C | 277,218 | 51,854 | 32,681 | 227 |
+| C | 277,225 | 51,856 | 32,681 | 227 |
 | CHeader | 16,838 | 3,504 | 3,097 | 304 |
 | CMake | 2,944 | 337 | 487 | 43 |
 
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.12.7` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Latest**: `nightly` (2026-12-01)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 104,106 · **Forks**: 7,347 · **Open issues**: 14,894 · **Contributors**: 1,973
+- **Stars**: 104,168 · **Forks**: 7,352 · **Open issues**: 14,895 · **Contributors**: 1,972
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 20548 · **Open PRs**: 312 · **Closed issues**: 13230 · **Open issues**: 1664 · **Commits**: 38924
+- **Releases**: 57 · **Merged PRs**: 20551 · **Open PRs**: 313 · **Closed issues**: 13230 · **Open issues**: 1665 · **Commits**: 38929
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 221 | 35 | 41 | 60 | 293 |
-| last60d | 2026-10-02 | 4 | 426 | 53 | 111 | 100 | 616 |
-| 90d | 2026-09-02 | 4 | 728 | 83 | 197 | 145 | 1085 |
-| last180d | 2026-06-04 | 7 | 1627 | 125 | 435 | 246 | 2630 |
-| 360d | 2025-12-06 | 12 | 3530 | 183 | 1026 | 402 | 5391 |
-| last720d | 2024-12-11 | 20 | 6352 | 229 | 2233 | 659 | 7599 |
+| 30d | 2026-11-02 | 3 | 213 | 36 | 39 | 57 | 301 |
+| last60d | 2026-10-03 | 4 | 423 | 53 | 110 | 101 | 623 |
+| 90d | 2026-09-03 | 4 | 713 | 84 | 187 | 142 | 1092 |
+| last180d | 2026-06-05 | 7 | 1629 | 124 | 433 | 247 | 2637 |
+| 360d | 2025-12-07 | 12 | 3531 | 183 | 1023 | 403 | 5398 |
+| last720d | 2024-12-12 | 20 | 6349 | 229 | 2233 | 659 | 7600 |
 
 ## Release assets
 
@@ -82,6 +82,25 @@ Lowest-scoring checks:
 | [nvim-win64.msi](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.msi) | 11.9 MiB | `native/win/x64` |
 | [nvim-win64.zip](https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.zip) | 12.0 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **188** distros on [repology.org](https://repology.org/project/neovim). **22** are ✅ on the latest upstream release, **126** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.12.6` | ⚠️ outdated |
+| Debian 14 | `0.12.4` | ⚠️ outdated |
+| Debian 13 | `0.10.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.11.6` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.5` | ⚠️ outdated |
+| Arch | `0.12.6` | ⚠️ outdated |
+| Homebrew | `0.12.7` | ✅ latest |
+| Fedora rawhide | `0.12.6` | ⚠️ outdated |
+| Nix unstable | `0.12.6` | ⚠️ outdated |
+| Void | `0.12.7` | ✅ latest |
+| Alpine edge | `0.12.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.12.6` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for neovim lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `neovim` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +110,4 @@ Install metadata for neovim lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:56:14Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:29:39Z._
