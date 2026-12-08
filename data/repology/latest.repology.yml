@@ -1,10 +1,121 @@
-- repo: chocolatey
-  binname: neovim
-  visiblename: Neovim
+- repo: deepin_25
+  subrepo: community
+  srcname: neovim
+  binnames:
+    - neovim
+    - neovim-runtime
+  visiblename: neovim
+  version: 0.10.4
+  origversion: 0.10.4-7
+  status: outdated
+  maintainers:
+    - team+vim@tracker.debian.org
+    - jamessan@debian.org
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: neovim
+  binnames:
+    - neovim
+    - neovim-runtime
+  visiblename: neovim
+  version: 0.4.4
+  origversion: 0.4.4-1
+  status: outdated
+  maintainers:
+    - team+vim@tracker.debian.org
+    - jamessan@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: neovim
+  binnames:
+    - neovim
+    - neovim-runtime
+  visiblename: neovim
   version: 0.12.6
+  origversion: 0.12.6-2
+  status: outdated
+  maintainers:
+    - team+vim@tracker.debian.org
+    - jamessan@debian.org
+  categories:
+    - misc
+- repo: epel_7
+  srcname: neovim
+  visiblename: neovim
+  version: 0.3.0
+  origversion: 0.3.0-2.el7
+  status: outdated
+  summary: Vim-fork focused on extensibility and agility
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+- repo: wakemeops
+  subrepo: terminal
+  binname: neovim
+  visiblename: neovim
+  version: 0.11.5
+  origversion: 0.11.5-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: aosc
+  srcname: app-editors/neovim
+  binname: neovim
+  visiblename: neovim
+  version: 0.12.7
+  origversion: 1:0.12.7
+  status: newest
+  summary: Vim-fork focused on extensibility and usability
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - editors
+- repo: nix_stable_26_05
+  srcname: neovim
+  visiblename: neovim
+  version: 0.12.4
   origversion: null
   status: outdated
-  summary: Vim-fork focused on extensibility and usability.
+  summary: Vim text editor fork focused on extensibility and agility
+  maintainers:
+    - gaetan@glepage.com
+    - nixpkgs@perchun.it
+    - khaneliman12@gmail.com
+    - marc@jakobi.dev
+  licenses:
+    - Apache-2.0
+    - Vim
+- repo: alpine_3_19
+  subrepo: community
+  srcname: neovim
+  binname: neovim
+  visiblename: neovim
+  version: 0.9.4
+  origversion: 0.9.4-r0
+  status: outdated
+  summary: Vim-fork focused on extensibility and agility
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND Vim
+- repo: raspbian_testing
+  subrepo: main
+  srcname: neovim
+  binnames:
+    - neovim
+    - neovim-runtime
+  visiblename: neovim
+  version: 0.12.6
+  origversion: 0.12.6-2
+  status: outdated
+  maintainers:
+    - team+vim@tracker.debian.org
+    - jamessan@debian.org
+  categories:
+    - misc
 - repo: aerynos
   srcname: neovim
   visiblename: neovim
@@ -56,19 +167,6 @@
 - repo: alpine_3_19
   subrepo: community
   srcname: neovim
-  binname: neovim
-  visiblename: neovim
-  version: 0.9.4
-  origversion: 0.9.4-r0
-  status: outdated
-  summary: Vim-fork focused on extensibility and agility
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND Vim
-- repo: alpine_3_19
-  subrepo: community
-  srcname: neovim
   binname: neovim-doc
   visiblename: neovim-doc
   version: 0.9.4
@@ -248,6 +346,21 @@
     - jakub@jirutka.cz
   licenses:
     - Apache-2.0 AND Vim
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: neovim
+  binnames:
+    - neovim
+    - neovim-runtime
+  visiblename: neovim
+  version: 0.11.6
+  origversion: 0.11.6-1
+  status: outdated
+  maintainers:
+    - team+vim@tracker.debian.org
+    - jamessan@debian.org
+  categories:
+    - universe/misc
 - repo: alpine_3_24
   subrepo: community
   srcname: neovim
@@ -281,6 +394,45 @@
   visiblename: neovim-lang
   version: 0.12.2
   origversion: 0.12.2-r0
+  status: outdated
+  summary: Languages for package neovim
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: neovim
+  binname: neovim
+  visiblename: neovim
+  version: 0.12.2
+  origversion: 0.12.2-r1
+  status: outdated
+  summary: Vim-fork focused on extensibility and agility
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: neovim
+  binname: neovim-doc
+  visiblename: neovim-doc
+  version: 0.12.2
+  origversion: 0.12.2-r1
+  status: outdated
+  summary: Vim-fork focused on extensibility and agility (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: neovim
+  binname: neovim-lang
+  visiblename: neovim-lang
+  version: 0.12.2
+  origversion: 0.12.2-r1
   status: outdated
   summary: Languages for package neovim
   maintainers:
@@ -362,18 +514,6 @@
     - Apache-2.0 and Vim
   categories:
     - Editors
-- repo: aosc
-  srcname: app-editors/neovim
-  binname: neovim
-  visiblename: neovim
-  version: 0.12.7
-  origversion: 1:0.12.7
-  status: newest
-  summary: Vim-fork focused on extensibility and usability
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - editors
 - repo: arch
   subrepo: extra
   srcname: neovim
@@ -463,12 +603,19 @@
   summary: Fork of Vim aiming to improve user experience, plugins and GUIs (manual pages)
   licenses:
     - Apache-2.0 AND custom:Vim
+- repo: chocolatey
+  binname: neovim
+  visiblename: Neovim
+  version: 0.12.7
+  origversion: null
+  status: newest
+  summary: Vim-fork focused on extensibility and usability.
 - repo: chromebrew
   srcname: neovim
   visiblename: neovim
-  version: 0.12.6
+  version: 0.12.7
   origversion: null
-  status: outdated
+  status: newest
   summary: Neovim is a refactor, and sometimes redactor, in the tradition of Vim (which itself derives from Stevie).
   licenses:
     - Apache-2.0 and vim
@@ -581,60 +728,6 @@
     - xiangzelong@deepin.org
   categories:
     - editors
-- repo: deepin_25
-  subrepo: community
-  srcname: neovim
-  binnames:
-    - neovim
-    - neovim-runtime
-  visiblename: neovim
-  version: 0.10.4
-  origversion: 0.10.4-7
-  status: outdated
-  maintainers:
-    - team+vim@tracker.debian.org
-    - jamessan@debian.org
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: neovim
-  binnames:
-    - neovim
-    - neovim-runtime
-  visiblename: neovim
-  version: 0.4.4
-  origversion: 0.4.4-1
-  status: outdated
-  maintainers:
-    - team+vim@tracker.debian.org
-    - jamessan@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: neovim
-  binnames:
-    - neovim
-    - neovim-runtime
-  visiblename: neovim
-  version: 0.12.6
-  origversion: 0.12.6-2
-  status: outdated
-  maintainers:
-    - team+vim@tracker.debian.org
-    - jamessan@debian.org
-  categories:
-    - misc
-- repo: epel_7
-  srcname: neovim
-  visiblename: neovim
-  version: 0.3.0
-  origversion: 0.3.0-2.el7
-  status: outdated
-  summary: Vim-fork focused on extensibility and agility
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
 - repo: epel_8
   srcname: neovim
   visiblename: neovim
@@ -817,20 +910,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: neovim
-  binnames:
-    - neovim
-  visiblename: neovim
-  version: 0.12.6
-  origversion: 0.12.6-1.fc44
-  status: outdated
-  summary: Vim-fork focused on extensibility and agility
-  licenses:
-    - Apache-2.0 AND Vim AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: neovim
   binnames:
@@ -844,15 +923,15 @@
     - Apache-2.0 AND Vim AND MIT
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: release
+- repo: fedora_44
+  subrepo: updates
   srcname: neovim
   binnames:
     - neovim
   visiblename: neovim
-  version: 0.12.5
-  origversion: 0.12.5-1.fc45
-  status: legacy
+  version: 0.12.6
+  origversion: 0.12.6-1.fc44
+  status: outdated
   summary: Vim-fork focused on extensibility and agility
   licenses:
     - Apache-2.0 AND Vim AND MIT
@@ -867,6 +946,20 @@
   version: 0.12.6
   origversion: 0.12.6-1.fc45
   status: outdated
+  summary: Vim-fork focused on extensibility and agility
+  licenses:
+    - Apache-2.0 AND Vim AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: neovim
+  binnames:
+    - neovim
+  visiblename: neovim
+  version: 0.12.5
+  origversion: 0.12.5-1.fc45
+  status: legacy
   summary: Vim-fork focused on extensibility and agility
   licenses:
     - Apache-2.0 AND Vim AND MIT
@@ -1027,6 +1120,21 @@
   summary: hyperextensible Vim-based text editor
   licenses:
     - Apache 2.0 License
+- repo: nix_stable_25_11
+  srcname: neovim-unwrapped
+  visiblename: neovim-unwrapped
+  version: 0.11.7
+  origversion: null
+  status: outdated
+  summary: Vim text editor fork focused on extensibility and agility
+  maintainers:
+    - gaetan@glepage.com
+    - nixpkgs@perchun.it
+    - khaneliman12@gmail.com
+    - marc@jakobi.dev
+  licenses:
+    - Apache-2.0
+    - Vim
 - repo: haikuports_master
   srcname: app-editors/neovim
   visiblename: app-editors/neovim
@@ -1077,22 +1185,6 @@
     - demm@kaosx.us
   licenses:
     - APACHE
-- repo: liguros_develop
-  srcname: app-editors/neovim
-  visiblename: app-editors/neovim
-  version: 0.11.7
-  origversion: 0.11.7-r1
-  status: legacy
-  summary: Vim-fork focused on extensibility and agility
-  maintainers:
-    - brahmajit.xyz@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - Apache-2.0
-    - vim
-  categories:
-    - app-editors
 - repo: kiss_community
   subrepo: community
   srcname: neovim
@@ -1185,6 +1277,22 @@
 - repo: liguros_develop
   srcname: app-editors/neovim
   visiblename: app-editors/neovim
+  version: 0.12.6
+  origversion: null
+  status: legacy
+  summary: Vim-fork focused on extensibility and agility
+  maintainers:
+    - brahmajit.xyz@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - Apache-2.0
+    - vim
+  categories:
+    - app-editors
+- repo: liguros_develop
+  srcname: app-editors/neovim
+  visiblename: app-editors/neovim
   version: 0.12.5
   origversion: 0.12.5-r1
   status: legacy
@@ -1230,21 +1338,22 @@
     - vim
   categories:
     - app-editors
-- repo: nix_unstable
-  srcname: neovim
-  visiblename: neovim
-  version: 0.12.6
-  origversion: null
-  status: outdated
-  summary: Vim text editor fork focused on extensibility and agility
+- repo: liguros_develop
+  srcname: app-editors/neovim
+  visiblename: app-editors/neovim
+  version: 0.11.7
+  origversion: 0.11.7-r1
+  status: legacy
+  summary: Vim-fork focused on extensibility and agility
   maintainers:
-    - gaetan@glepage.com
-    - nixpkgs@perchun.it
-    - khaneliman12@gmail.com
-    - marc@jakobi.dev
+    - brahmajit.xyz@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
   licenses:
     - Apache-2.0
-    - Vim
+    - vim
+  categories:
+    - app-editors
 - repo: liguros_develop
   srcname: app-editors/neovim
   visiblename: app-editors/neovim
@@ -1316,21 +1425,6 @@
   categories:
     - editors
 - repo: mageia_10
-  subrepo: core/release
-  srcname: neovim
-  binnames:
-    - neovim
-    - neovim-data
-  visiblename: neovim
-  version: 0.11.5
-  origversion: 0.11.5-1.mga10
-  status: outdated
-  summary: Vim-fork focused on extensibility and usability
-  licenses:
-    - ASL 2.0
-  categories:
-    - Editors
-- repo: mageia_10
   subrepo: core/updates
   srcname: neovim
   binnames:
@@ -1339,6 +1433,21 @@
   visiblename: neovim
   version: 0.11.5
   origversion: 0.11.5-1.1.mga10
+  status: outdated
+  summary: Vim-fork focused on extensibility and usability
+  licenses:
+    - ASL 2.0
+  categories:
+    - Editors
+- repo: mageia_10
+  subrepo: core/release
+  srcname: neovim
+  binnames:
+    - neovim
+    - neovim-data
+  visiblename: neovim
+  version: 0.11.5
+  origversion: 0.11.5-1.mga10
   status: outdated
   summary: Vim-fork focused on extensibility and usability
   licenses:
@@ -1416,15 +1525,6 @@
   summary: Fork of Vim aiming to improve user experience, plugins, and GUIs (mingw-w64)
   licenses:
     - spdx:Apache-2.0
-- repo: scoop
-  subrepo: main
-  binname: neovim
-  visiblename: neovim
-  version: 0.12.7
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0,Vim
 - repo: msys2_ucrt64
   srcname: mingw-w64-neovim
   binname: mingw-w64-ucrt-x86_64-neovim
@@ -1532,36 +1632,6 @@
   licenses:
     - Apache-2.0
     - Vim
-- repo: nix_stable_25_11
-  srcname: neovim-unwrapped
-  visiblename: neovim-unwrapped
-  version: 0.11.7
-  origversion: null
-  status: outdated
-  summary: Vim text editor fork focused on extensibility and agility
-  maintainers:
-    - gaetan@glepage.com
-    - nixpkgs@perchun.it
-    - khaneliman12@gmail.com
-    - marc@jakobi.dev
-  licenses:
-    - Apache-2.0
-    - Vim
-- repo: nix_stable_26_05
-  srcname: neovim
-  visiblename: neovim
-  version: 0.12.4
-  origversion: null
-  status: outdated
-  summary: Vim text editor fork focused on extensibility and agility
-  maintainers:
-    - gaetan@glepage.com
-    - nixpkgs@perchun.it
-    - khaneliman12@gmail.com
-    - marc@jakobi.dev
-  licenses:
-    - Apache-2.0
-    - Vim
 - repo: nix_stable_26_05
   srcname: neovim-unwrapped
   visiblename: neovim-unwrapped
@@ -1607,21 +1677,21 @@
   licenses:
     - Apache-2.0
     - Vim
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: nix_unstable
   srcname: neovim
-  binnames:
-    - neovim
-    - neovim-runtime
   visiblename: neovim
-  version: 0.7.2
-  origversion: 0.7.2-7
+  version: 0.12.6
+  origversion: null
   status: outdated
+  summary: Vim text editor fork focused on extensibility and agility
   maintainers:
-    - team+vim@tracker.debian.org
-    - jamessan@debian.org
-  categories:
-    - misc
+    - gaetan@glepage.com
+    - nixpkgs@perchun.it
+    - khaneliman12@gmail.com
+    - marc@jakobi.dev
+  licenses:
+    - Apache-2.0
+    - Vim
 - repo: nix_unstable
   srcname: neovim-unwrapped
   visiblename: neovim-unwrapped
@@ -1783,15 +1853,6 @@
   summary: Vim fork maintained by the community
   maintainers:
     - elsie19@pm.me
-- repo: serenityos
-  srcname: neovim
-  visiblename: neovim
-  version: 0.12.6
-  origversion: null
-  status: outdated
-  summary: hyperextensible Vim-based text editor
-  categories:
-    - Text Editor
 - repo: pacstall
   srcname: neovim-deb
   binname: neovim-deb
@@ -1806,8 +1867,8 @@
   srcname: neovim-git
   binname: neovim-git
   visiblename: neovim-git
-  version: d39af8fa
-  origversion: d39af8fa-1
+  version: d6dda69f
+  origversion: d6dda69f-1
   status: rolling
   summary: Vim fork maintained by the community
   maintainers:
@@ -1828,7 +1889,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: neovim
   binnames:
     - neovim
@@ -1843,7 +1904,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: neovim
   binnames:
     - neovim
@@ -1894,9 +1955,9 @@
   srcname: editors/neovim
   binname: neovim
   visiblename: editors/neovim
-  version: 0.12.6
+  version: 0.12.7
   origversion: null
-  status: outdated
+  status: newest
   summary: Vim fork focused on extensibility and usability
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -1938,6 +1999,21 @@
     - jamessan@debian.org
   categories:
     - editors
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: neovim
+  binnames:
+    - neovim
+    - neovim-runtime
+  visiblename: neovim
+  version: 0.7.2
+  origversion: 0.7.2-7
+  status: outdated
+  maintainers:
+    - team+vim@tracker.debian.org
+    - jamessan@debian.org
+  categories:
+    - misc
 - repo: raspbian_stable
   subrepo: main
   srcname: neovim
@@ -1947,21 +2023,6 @@
   visiblename: neovim
   version: 0.10.4
   origversion: 0.10.4-8+deb13u1
-  status: outdated
-  maintainers:
-    - team+vim@tracker.debian.org
-    - jamessan@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: neovim
-  binnames:
-    - neovim
-    - neovim-runtime
-  visiblename: neovim
-  version: 0.12.4
-  origversion: 0.12.4-1
   status: outdated
   maintainers:
     - team+vim@tracker.debian.org
@@ -2018,6 +2079,24 @@
     - ASL 2.0
   categories:
     - Editors
+- repo: scoop
+  subrepo: main
+  binname: neovim
+  visiblename: neovim
+  version: 0.12.7
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0,Vim
+- repo: serenityos
+  srcname: neovim
+  visiblename: neovim
+  version: 0.12.6
+  origversion: null
+  status: outdated
+  summary: hyperextensible Vim-based text editor
+  categories:
+    - Text Editor
 - repo: slackbuilds
   srcname: development/neovim
   visiblename: development/neovim
@@ -2154,16 +2233,6 @@
   summary: neovim
   maintainers:
     - starkos@disroot.org
-- repo: wikidata
-  srcname: Q28975246
-  visiblename: Neovim
-  version: 0.12.5
-  origversion: null
-  status: outdated
-  summary: modal text editor based on Vim, focused on improving extensibility and maintainability
-  licenses:
-    - Apache License 2.0
-    - Vim license
 - repo: t2
   srcname: neovim
   visiblename: neovim
@@ -2271,21 +2340,6 @@
   visiblename: neovim
   version: 0.10.4
   origversion: 0.10.4-8build2
-  status: outdated
-  maintainers:
-    - team+vim@tracker.debian.org
-    - jamessan@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: neovim
-  binnames:
-    - neovim
-    - neovim-runtime
-  visiblename: neovim
-  version: 0.11.6
-  origversion: 0.11.6-1
   status: outdated
   maintainers:
     - team+vim@tracker.debian.org
@@ -2418,15 +2472,6 @@
   subrepo: terminal
   binname: neovim
   visiblename: neovim
-  version: 0.11.5
-  origversion: 0.11.5-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: neovim
-  visiblename: neovim
   version: 0.11.4
   origversion: 0.11.4-1~ops2deb
   status: legacy
@@ -2477,3 +2522,13 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
+- repo: wikidata
+  srcname: Q28975246
+  visiblename: Neovim
+  version: 0.12.5
+  origversion: null
+  status: outdated
+  summary: modal text editor based on Vim, focused on improving extensibility and maintainability
+  licenses:
+    - Apache License 2.0
+    - Vim license
