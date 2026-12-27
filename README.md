@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 104,533 · **Forks**: 7,411 · **Open issues**: 14,980 · **Contributors**: 2,001
+- **Stars**: 104,594 · **Forks**: 7,413 · **Open issues**: 14,982 · **Contributors**: 2,001
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 20755 · **Open PRs**: 344 · **Closed issues**: 13290 · **Open issues**: 1690 · **Commits**: 39159
+- **Releases**: 58 · **Merged PRs**: 20755 · **Open PRs**: 346 · **Closed issues**: 13290 · **Open issues**: 1692 · **Commits**: 39159
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 4 | 227 | 61 | 41 | 65 | 350 |
-| last60d | 2026-10-27 | 4 | 468 | 85 | 89 | 114 | 737 |
-| 90d | 2026-09-27 | 5 | 683 | 105 | 159 | 154 | 1088 |
-| last180d | 2026-06-29 | 7 | 1607 | 152 | 427 | 262 | 2585 |
-| 360d | 2025-12-31 | 13 | 3543 | 214 | 1001 | 432 | 5432 |
-| last720d | 2025-01-05 | 20 | 6409 | 261 | 2198 | 680 | 7678 |
+| 30d | 2026-11-27 | 4 | 222 | 63 | 39 | 62 | 293 |
+| last60d | 2026-10-28 | 4 | 461 | 87 | 85 | 114 | 634 |
+| 90d | 2026-09-28 | 5 | 673 | 108 | 158 | 156 | 955 |
+| last180d | 2026-06-30 | 7 | 1589 | 154 | 424 | 264 | 2460 |
+| 360d | 2026-01-01 | 13 | 3537 | 216 | 1000 | 434 | 5334 |
+| last720d | 2025-01-06 | 20 | 6401 | 262 | 2196 | 682 | 7667 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for neovim lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:40:57Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:30:20Z._
