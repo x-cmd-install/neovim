@@ -1,0 +1,334 @@
+about:
+  description: "Vim-fork focused on extensibility and usability"
+  license: NOASSERTION
+  homepage: https://neovim.io
+  head: 022726f
+  archived: false
+  latestVersion: "nightly"
+  latestRelease: "v0.13.0"
+  latestPrerelease: "nightly"
+  collectedAt: 2027-01-02T05:52:22Z
+timeline:
+  created: 2014-01-31
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2026-12-09
+  lastPrerelease: 2027-01-02
+popularity:
+  star: 104759
+  watcher: 1086
+  fork: 7417
+  release: 58
+  contributor: 2014
+  pullRequest: 27100
+  issue: 15006
+language:
+  Vim Script: 15943417
+  Lua: 14865598
+  C: 11519199
+  Vim9 Script: 1087963
+  CMake: 156191
+  Zig: 74289
+  Shell: 64908
+  JavaScript: 41041
+  Makefile: 12692
+  HTML: 12301
+  Roff: 9360
+  Python: 8405
+  C++: 5662
+  Batchfile: 320
+  CSS: 199
+  Ruby: 182
+totalBytes: 43801727
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 336
+    openPR: 51
+    closedIssue: 54
+    openIssue: 55
+    commit: 460
+  last60d:
+    since: 2026-11-03
+    release: 4
+    mergedPR: 560
+    openPR: 77
+    closedIssue: 99
+    openIssue: 103
+    commit: 801
+  last90d:
+    since: 2026-10-04
+    release: 5
+    mergedPR: 772
+    openPR: 90
+    closedIssue: 174
+    openIssue: 144
+    commit: 1122
+  last180d:
+    since: 2026-07-06
+    release: 6
+    mergedPR: 1672
+    openPR: 142
+    closedIssue: 436
+    openIssue: 253
+    commit: 2627
+  last360d:
+    since: 2026-01-07
+    release: 13
+    mergedPR: 3624
+    openPR: 207
+    closedIssue: 1019
+    openIssue: 422
+    commit: 5501
+  last720d:
+    since: 2025-01-12
+    release: 20
+    mergedPR: 6506
+    openPR: 253
+    closedIssue: 2214
+    openIssue: 663
+    commit: 7747
+total:
+  release: 58
+  mergedPR: 20905
+  openPR: 337
+  closedIssue: 13328
+  openIssue: 1678
+  commit: 39302
+---
+path: /home/runner/.x-repo/github.com/neovim/neovim
+collectedAt: 2027-01-02T05:53:18Z
+loc:
+  VimScript:
+    code: 416743
+    comments: 22043
+    blanks: 21083
+    files: 2062
+  Lua:
+    code: 362832
+    comments: 64465
+    blanks: 33984
+    files: 869
+  C:
+    code: 273170
+    comments: 51959
+    blanks: 31803
+    files: 218
+  CHeader:
+    code: 16151
+    comments: 3427
+    blanks: 2925
+    files: 292
+  CMake:
+    code: 2895
+    comments: 340
+    blanks: 483
+    files: 45
+  Zig:
+    code: 1543
+    comments: 60
+    blanks: 200
+    files: 8
+  Scheme:
+    code: 1497
+    comments: 130
+    blanks: 365
+    files: 25
+  Sh:
+    code: 1365
+    comments: 178
+    blanks: 211
+    files: 11
+  JavaScript:
+    code: 1186
+    comments: 84
+    blanks: 165
+    files: 6
+  ForgeConfig:
+    code: 884
+    comments: 2015
+    blanks: 872
+    files: 1
+  Makefile:
+    code: 304
+    comments: 51
+    blanks: 67
+    files: 5
+  Python:
+    code: 231
+    comments: 22
+    blanks: 63
+    files: 9
+  Svg:
+    code: 147
+    comments: 0
+    blanks: 0
+    files: 1
+  Xml:
+    code: 98
+    comments: 8
+    blanks: 5
+    files: 2
+  Bash:
+    code: 86
+    comments: 6
+    blanks: 13
+    files: 1
+  Json:
+    code: 81
+    comments: 0
+    blanks: 0
+    files: 2
+  Toml:
+    code: 55
+    comments: 19
+    blanks: 2
+    files: 1
+  Autoconf:
+    code: 49
+    comments: 64
+    blanks: 15
+    files: 7
+  Html:
+    code: 35
+    comments: 0
+    blanks: 4
+    files: 2
+  Zsh:
+    code: 30
+    comments: 3
+    blanks: 3
+    files: 1
+  Css:
+    code: 16
+    comments: 0
+    blanks: 0
+    files: 1
+  Batch:
+    code: 11
+    comments: 0
+    blanks: 1
+    files: 5
+  Ruby:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1814
+    blanks: 469
+    files: 10
+  Text:
+    code: 0
+    comments: 148711
+    blanks: 28187
+    files: 176
+total:
+  code: 1079807
+  comments: 295409
+  blanks: 120953
+  files: 3761
+---
+date: "2026-12-28"
+repo:
+  name: github.com/neovim/neovim
+  commit: da4860e3020a47356a74ae10dc897c954bf3efcb
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 4.9
+checks:
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Code-Review
+    score: 5
+    reason: Found 13/25 approved changesets -- score normalized to 5
+    details: null
+  - name: Dangerous-Workflow
+    score: -1
+    reason: no workflows found
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 10 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Token-Permissions
+    score: -1
+    reason: No tokens found
+    details: null
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: License
+    score: 9
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE.txt:0'
+      - 'Warn: project license file does not contain an FSF or OSI license.'
+  - name: Pinned-Dependencies
+    score: -1
+    reason: no dependencies found
+    details:
+      - 'Info: Possibly incomplete results: error parsing shell code: `^` must follow an expression: scripts/vim-patch.sh:0'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
+  - name: Branch-Protection
+    score: 3
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Info: ''allow deletion'' disabled on branch ''master'''
+      - 'Info: ''force pushes'' disabled on branch ''master'''
+      - 'Warn: ''branch protection settings apply to administrators'' is disabled on branch ''master'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''master'''
+      - 'Warn: branch ''master'' does not require approvers'
+      - 'Warn: codeowners review is not required on branch ''master'''
+      - 'Warn: ''last push approval'' is disabled on branch ''master'''
+      - 'Warn: ''up-to-date branches'' is disabled on branch ''master'''
+      - 'Info: status check found to merge onto on branch ''master'''
+      - 'Info: PRs are required in order to make changes on branch ''master'''
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact nightly not signed: https://api.github.com/repos/neovim/neovim/releases/503468031'
+      - 'Warn: release artifact v0.13.0 not signed: https://api.github.com/repos/neovim/neovim/releases/475584517'
+      - 'Warn: release artifact stable not signed: https://api.github.com/repos/neovim/neovim/releases/475584377'
+      - 'Warn: release artifact v0.12.7 not signed: https://api.github.com/repos/neovim/neovim/releases/464815329'
+      - 'Warn: release artifact v0.12.6 not signed: https://api.github.com/repos/neovim/neovim/releases/408064517'
+      - 'Warn: release artifact nightly is not immutable: https://api.github.com/repos/neovim/neovim/releases/503468031'
+      - 'Warn: release artifact v0.13.0 is not immutable: https://api.github.com/repos/neovim/neovim/releases/475584517'
+      - 'Warn: release artifact stable is not immutable: https://api.github.com/repos/neovim/neovim/releases/475584377'
+      - 'Warn: release artifact v0.12.7 is not immutable: https://api.github.com/repos/neovim/neovim/releases/464815329'
+      - 'Warn: release artifact v0.12.6 is not immutable: https://api.github.com/repos/neovim/neovim/releases/408064517'
+      - 'Warn: release artifact nightly does not have provenance: https://api.github.com/repos/neovim/neovim/releases/503468031'
+      - 'Warn: release artifact v0.13.0 does not have provenance: https://api.github.com/repos/neovim/neovim/releases/475584517'
+      - 'Warn: release artifact stable does not have provenance: https://api.github.com/repos/neovim/neovim/releases/475584377'
+      - 'Warn: release artifact v0.12.7 does not have provenance: https://api.github.com/repos/neovim/neovim/releases/464815329'
+      - 'Warn: release artifact v0.12.6 does not have provenance: https://api.github.com/repos/neovim/neovim/releases/408064517'
+  - name: SAST
+    score: 10
+    reason: SAST tool is run on all commits
+    details:
+      - 'Info: all commits (30) are checked with a SAST tool'
+---
