@@ -14,14 +14,14 @@ x install neovim
 
 ## Code insight
 
-Total: **1,078,686** lines of code across **3485** files in the top 5 languages.
+Total: **1,079,415** lines of code across **3486** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| VimScript | 416,725 | 22,046 | 21,071 | 2062 |
-| Lua | 362,330 | 64,401 | 33,948 | 868 |
-| C | 273,155 | 51,953 | 31,804 | 218 |
-| CHeader | 16,152 | 3,428 | 2,922 | 292 |
+| VimScript | 416,743 | 22,043 | 21,083 | 2062 |
+| Lua | 362,832 | 64,465 | 33,984 | 869 |
+| C | 273,170 | 51,959 | 31,803 | 218 |
+| CHeader | 16,151 | 3,427 | 2,925 | 292 |
 | CMake | 2,895 | 340 | 483 | 45 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly` (2026-12-09)
-- **Last commit**: 2027-01-01
+- **Last commit**: 2027-01-02
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 104,730 · **Forks**: 7,415 · **Open issues**: 15,001 · **Contributors**: 2,013
+- **Stars**: 104,759 · **Forks**: 7,417 · **Open issues**: 15,006 · **Contributors**: 2,014
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 20876 · **Open PRs**: 340 · **Closed issues**: 13318 · **Open issues**: 1683 · **Commits**: 39267
+- **Releases**: 58 · **Merged PRs**: 20905 · **Open PRs**: 337 · **Closed issues**: 13328 · **Open issues**: 1678 · **Commits**: 39302
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 314 | 55 | 52 | 55 | 425 |
-| last60d | 2026-11-02 | 4 | 535 | 80 | 97 | 106 | 766 |
-| 90d | 2026-10-03 | 5 | 747 | 93 | 170 | 148 | 1087 |
-| last180d | 2026-07-05 | 7 | 1656 | 145 | 434 | 255 | 2592 |
-| 360d | 2026-01-06 | 13 | 3601 | 210 | 1013 | 426 | 5466 |
-| last720d | 2025-01-11 | 20 | 6481 | 256 | 2207 | 668 | 7718 |
+| 30d | 2026-12-03 | 3 | 336 | 51 | 54 | 55 | 460 |
+| last60d | 2026-11-03 | 4 | 560 | 77 | 99 | 103 | 801 |
+| 90d | 2026-10-04 | 5 | 772 | 90 | 174 | 144 | 1122 |
+| last180d | 2026-07-06 | 6 | 1672 | 142 | 436 | 253 | 2627 |
+| 360d | 2026-01-07 | 13 | 3624 | 207 | 1019 | 422 | 5501 |
+| last720d | 2025-01-12 | 20 | 6506 | 253 | 2214 | 663 | 7747 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for neovim lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:34:14Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:53:40Z._
